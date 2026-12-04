@@ -8,6 +8,11 @@
 
 # production
 /build
+/dist
+
+# yarn berry
+.yarn/cache
+.yarn/install-state.gz
 
 # misc
 .DS_Store
